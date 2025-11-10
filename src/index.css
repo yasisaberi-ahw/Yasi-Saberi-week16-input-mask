@@ -1,0 +1,40 @@
+.app-container {
+  position: relative;
+  width: 220px;
+  margin: 100px auto;
+  font-family: sans-serif;
+}
+
+.city-input {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #ff1493;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  color: #000;
+  background-color: #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.city-input:focus {
+  border-color: #ff0;
+  box-shadow: inset 0 0 5px 2px rgba(255, 20, 147, 0.7);
+}
+
+.suggestion-text {
+  color: #ccc;
+  position: absolute;
+  top: 38px;
+  left: 10px;
+  font-size: 14px;
+  z-index: 1;
+  pointer-events: auto;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.suggestion-text:hover {
+  color: #ff1493;
+}
